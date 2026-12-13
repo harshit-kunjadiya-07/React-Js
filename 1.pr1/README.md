@@ -100,6 +100,14 @@ npm run dev
 
 **Technology:** React.js, JavaScript and CSS
 
----
+# project image
+
+![Project Image](./output/1.jpg)
+![Project Image](./output/2.jpg)
+![Project Image](./output/3.jpg)
+
+# Project Video
+
+[ project2 Video](https://drive.google.com/file/d/1tHUS1FZdA1Y7L7tgTiprKFy2suOs7PNw/view?usp=sharing))
 
 *This project is created for learning and frontend development practice.*

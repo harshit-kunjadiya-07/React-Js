@@ -1,4 +1,3 @@
-
 function VehicleCard({ name, image, category, isNew }) {
     return (
         <article className="vehicle-card">
@@ -35,35 +34,35 @@ function Home() {
             name: "iX1 LWB",
             category: "SUV",
             isNew: true,
-            image: "/images/ix1.png",
+            image: "./src/assets/bmw.png",
         },
         {
             id: 2,
             name: "i7",
             category: "Sedan",
             isNew: true,
-            image: "/images/i7.png",
+            image: "./src/assets/i7.png",
         },
         {
             id: 3,
             name: "i5",
             category: "Sedan",
             isNew: false,
-            image: "/images/i5.png",
+            image: "./src/assets/i5.png",
         },
         {
             id: 4,
             name: "i5 LWB",
             category: "Sedan",
             isNew: true,
-            image: "/images/i5-lwb.png",
+            image: "./src/assets/lwb.png",
         },
         {
             id: 5,
             name: "BMW iX",
             category: "SUV",
             isNew: false,
-            image: "/images/ix.png",
+            image: "./src/assets/ix.png",
         },
     ];
 
@@ -106,7 +105,7 @@ function Home() {
                 <h2>BMW M</h2>
 
                 <div className="bmw">
-                    <img src="/images/bmw_m.png" alt="BMW M" />
+                    <img src="bmw_m.png" alt="BMW M" />
                 </div>
 
                 <h2>Price</h2>

@@ -109,5 +109,3 @@ npm run dev
 # Project Video
 
 [ project Video](https://drive.google.com/file/d/1-ra9ITz2iujVTuKAEBAD8pQbYVpzla6t/view?usp=sharing)
-
-*This project is created for learning and frontend development practice.*

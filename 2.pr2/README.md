@@ -1,10 +1,27 @@
+
 # ✨ Web Academy – Modern Educational Website
 
-\<p align="center">   \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&size=30&pause=1000&color=2563EB&center=true&vCenter=true&width=750&lines=Welcome+to+Web+Academy;Learn+Today%2C+Build+Tomorrow;Explore+Modern+Web+Development;Create+Your+Digital+Future](https://readme-typing-svg.demolab.com?font=Fira+Code\&size=30\&pause=1000\&color=2563EB\&center=true\&vCenter=true\&width=750\&lines=Welcome+to+Web+Academy;Learn+Today%2C+Build+Tomorrow;Explore+Modern+Web+Development;Create+Your+Digital+Future)!" alt="Animated Typing"/> \</p>
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=32&pause=1000&color=2563EB&center=true&vCenter=true&width=850&lines=Welcome+to+Web+Academy;Learn+Today%2C+Build+Tomorrow;Explore+Modern+Web+Development;Create+Your+Digital+Future" alt="Typing SVG" />
+</p>
 
-\<p align="center">   🚀 A Modern, Responsive and Interactive Educational Website \</p>
+<p align="center">
+  🚀 A Modern, Responsive and Interactive Educational Website
+</p>
 
-\<p align="center">   \<img src="[https://img.shields.io/badge/React.js-Frontend-61DAFB?style=for-the-badge&logo=react&logoColor=black](https://img.shields.io/badge/React.js-Frontend-61DAFB?style=for-the-badge\&logo=react\&logoColor=black)"/>   \<img src="[https://img.shields.io/badge/Bootstrap-5-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white](https://img.shields.io/badge/Bootstrap-5-7952B3?style=for-the-badge\&logo=bootstrap\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/CSS3-Animations-1572B6?style=for-the-badge&logo=css3](https://img.shields.io/badge/CSS3-Animations-1572B6?style=for-the-badge\&logo=css3)"/>   \<img src="[https://img.shields.io/badge/JavaScript-ES6+-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black](https://img.shields.io/badge/JavaScript-ES6+-F7DF1E?style=for-the-badge\&logo=javascript\&logoColor=black)"/>   \<img src="[https://img.shields.io/badge/Responsive-Design-success?style=for-the-badge](https://img.shields.io/badge/Responsive-Design-success?style=for-the-badge)"/> \</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/React.js-Frontend-61DAFB?style=for-the-badge&logo=react&logoColor=black"/>
+  <img src="https://img.shields.io/badge/Bootstrap-5-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white"/>
+  <img src="https://img.shields.io/badge/CSS3-Animations-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
+  <img src="https://img.shields.io/badge/JavaScript-ES6+-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
+  <img src="https://img.shields.io/badge/Responsive-Design-22C55E?style=for-the-badge"/>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Status-Active-success?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Made%20With-Love-red?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Platform-GitHub-black?style=flat-square&logo=github"/>
+</p>
 
 ---
 
@@ -14,57 +31,81 @@
 
 The project focuses on delivering an attractive and user-friendly educational experience with professional styling, interactive course cards, smooth animations, and responsive layouts.
 
-It includes modern visual effects such as animated gradient text, floating images, scroll reveal effects, hover transitions, and interactive buttons.
+It includes modern visual effects such as:
+
+- Animated gradient text
+- Floating images
+- Scroll reveal effects
+- Interactive buttons
+- Hover transitions
+- Responsive layouts
+- Modern UI components
 
 ---
 
 ## 🎨 Animated Project Features
 
-\<table>
-\<tr>
-\<td align="center" width="50%">
-\<h3>🎨 Modern UI\</h3>
-\<img src="[https://img.shields.io/badge/Design-Modern-2563EB?style=for-the-badge](https://img.shields.io/badge/Design-Modern-2563EB?style=for-the-badge)"/>
-\<p>Professional layouts, gradients, shadows and modern styling.\</p>
-\</td>
-\<td align="center" width="50%">
-\<h3>✨ CSS Animations\</h3>
-\<img src="[https://img.shields.io/badge/Effects-Smooth-7C3AED?style=for-the-badge](https://img.shields.io/badge/Effects-Smooth-7C3AED?style=for-the-badge)"/>
-\<p>Floating images, hover effects and smooth transitions.\</p>
-\</td>
-\</tr>
-\<tr>
-\<td align="center" width="50%">
-\<h3>🚀 Scroll Reveal\</h3>
-\<img src="[https://img.shields.io/badge/Animation-Interactive-06B6D4?style=for-the-badge](https://img.shields.io/badge/Animation-Interactive-06B6D4?style=for-the-badge)"/>
-\<p>Elements animate when entering the viewport.\</p>
-\</td>
-\<td align="center" width="50%">
-\<h3>📱 Responsive Design\</h3>
-\<img src="[https://img.shields.io/badge/Support-All_Devices-16A34A?style=for-the-badge](https://img.shields.io/badge/Support-All_Devices-16A34A?style=for-the-badge)"/>
-\<p>Compatible with desktop, tablet and mobile screens.\</p>
-\</td>
-\</tr>
-\</table>
+<table>
+<tr>
+<td align="center" width="50%">
+
+### 🎨 Modern UI
+
+<img src="https://img.shields.io/badge/Design-Modern-2563EB?style=for-the-badge"/>
+
+Professional layouts, gradients, shadows and modern styling.
+
+</td>
+<td align="center" width="50%">
+
+### ✨ CSS Animations
+
+<img src="https://img.shields.io/badge/Effects-Smooth-7C3AED?style=for-the-badge"/>
+
+Floating images, hover effects and smooth transitions.
+
+</td>
+</tr>
+<tr>
+<td align="center" width="50%">
+
+### 🚀 Scroll Reveal
+
+<img src="https://img.shields.io/badge/Animation-Interactive-06B6D4?style=for-the-badge"/>
+
+Elements animate when entering the viewport.
+
+</td>
+<td align="center" width="50%">
+
+### 📱 Responsive Design
+
+<img src="https://img.shields.io/badge/Support-All_Devices-16A34A?style=for-the-badge"/>
+
+Compatible with desktop, tablet and mobile screens.
+
+</td>
+</tr>
+</table>
 
 ---
 
 ## ✨ Animations and Visual Effects
 
-| Component     | Animation Effect            |
-| ------------- | --------------------------- |
-| Navbar        | Animated gradient underline |
-| Hero Section  | Fade-in and slide-up        |
-| Hero Image    | Floating animation          |
-| Heading       | Animated gradient text      |
-| Course Cards  | Hover lift and image zoom   |
-| Buttons       | Gradient hover transitions  |
-| Images        | Smooth zoom effects         |
-| Feedback Form | Animated focus effects      |
-| Sections      | Scroll reveal animations    |
-| Footer        | Smooth link transitions     |
-| Mobile        | Responsive animations       |
-| Accessibility | Reduced-motion support      |
+| Component | Animation Effect |
+|---|---|
+| Navbar | Animated gradient underline |
+| Hero Section | Fade-in and slide-up |
+| Hero Image | Floating animation |
+| Heading | Animated gradient text |
+| Course Cards | Hover lift and image zoom |
+| Buttons | Gradient hover transitions |
+| Images | Smooth zoom effects |
+| Feedback Form | Animated focus effects |
+| Sections | Scroll reveal animations |
+| Footer | Smooth link transitions |
+| Mobile | Responsive animations |
+| Accessibility | Reduced-motion support |
 
 ### 🎬 Animation Technologies
 
@@ -79,20 +120,20 @@ It includes modern visual effects such as animated gradient text, floating image
 
 ## 🛠️ Technologies Used
 
-\<p align="center">
-&#x20; \<img src="[https://skillicons.dev/icons?i=react,js,html,css,bootstrap,vite,github,vscode](https://skillicons.dev/icons?i=react,js,html,css,bootstrap,vite,github,vscode)" alt="Technology Stack"/>
-\</p>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=react,js,html,css,bootstrap,vite,github,vscode" alt="Technology Stack"/>
+</p>
 
-| Technology            | Purpose                    |
-| --------------------- | -------------------------- |
-| React.js              | Frontend development       |
-| JavaScript            | Interactive functionality  |
-| HTML5                 | Website structure          |
-| CSS3                  | Styling and animations     |
-| Bootstrap 5           | Responsive layouts         |
-| Intersection Observer | Scroll animations          |
-| Vite                  | Development and build tool |
-| GitHub                | Version control            |
+| Technology | Purpose |
+|---|---|
+| React.js | Frontend development |
+| JavaScript | Interactive functionality |
+| HTML5 | Website structure |
+| CSS3 | Styling and animations |
+| Bootstrap 5 | Responsive layouts |
+| Intersection Observer | Scroll animations |
+| Vite | Development and build tool |
+| GitHub | Version control |
 
 ---
 
@@ -105,7 +146,6 @@ web-academy/
 │   └── my.png
 │
 ├── src/
-│   │
 │   ├── components/
 │   │   ├── Header.jsx
 │   │   ├── Home.jsx
@@ -121,10 +161,6 @@ web-academy/
 ├── .github/
 │   └── workflows/
 │       └── snake.yml
-│
-├── assets/
-│   ├── web-academy-banner.gif
-│   └── web-academy-demo.gif
 │
 ├── index.html
 ├── package.json
@@ -180,7 +216,7 @@ http://localhost:5173
 
 ### 1. CSS Animation File
 
-File: `src/animations.css`
+**File:** `src/animations.css`
 
 Contains:
 
@@ -197,7 +233,7 @@ Contains:
 
 ### 2. Scroll Animation
 
-File: `src/scrollAnimation.js`
+**File:** `src/scrollAnimation.js`
 
 Uses React `useEffect()` and the Intersection Observer API to detect when elements enter the viewport.
 
@@ -229,66 +265,32 @@ image-hover
 
 ---
 
-## 🎬 Website Preview
+## 🐍 GitHub Contribution Snake Animation
 
-Add your actual website recording here:
+Display an animated contribution snake using your GitHub contribution graph.
 
-\<p align="center">
-&#x20; \<img src="assets/web-academy-demo.gif" width="90%" alt="Web Academy Website Demo"/>
-\</p>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/YOUR_GITHUB_USERNAME/YOUR_GITHUB_USERNAME/output/github-snake.svg" alt="GitHub Contribution Snake"/>
+</p>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/YOUR_GITHUB_USERNAME/YOUR_GITHUB_USERNAME/output/github-snake-dark.svg" alt="GitHub Contribution Snake Dark"/>
+</p>
+
+**Note:** Replace `YOUR_GITHUB_USERNAME` with your GitHub username. The snake SVGs must first be generated and published to the `output` branch using GitHub Actions. This display does not generate them automatically.
 
 ---
 
-## 🐍 GitHub Contribution Snake Animation
+## 📊 GitHub Profile Statistics
 
-This optional GitHub Actions workflow generates a contribution snake for your GitHub profile.
-
-Create:
-
-`.github/workflows/snake.yml`
-
-```yaml
-name: Generate Contribution Snake
-
-on:
-  schedule:
-    - cron: "0 0 * * *"
-  workflow_dispatch:
-
-permissions:
-  contents: write
-
-jobs:
-  generate:
-    runs-on: ubuntu-latest
-
-    steps:
-      - name: Generate Snake
-        uses: Platane/snk@v3
-        with:
-          github_user_name: YOUR_GITHUB_USERNAME
-          outputs: |
-            dist/github-snake.svg
-            dist/github-snake-dark.svg?palette=github-dark
-
-      - name: Deploy SVG
-        uses: crazy-max/ghaction-github-pages@v4
-        with:
-          target_branch: output
-          build_dir: dist
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-```
-
-After configuring the workflow, display the generated animation:
-
-```html
 <p align="center">
-  <img src="https://raw.githubusercontent.com/YOUR_GITHUB_USERNAME/web-academy/output/github-snake.svg" alt="Contribution Snake"/>
+  <img src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight&hide_border=true" height="165" alt="GitHub Stats"/>
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_GITHUB_USERNAME&theme=tokyonight&hide_border=true" height="165" alt="GitHub Streak"/>
 </p>
-```
 
-Replace `YOUR_GITHUB_USERNAME` with your GitHub username. The workflow requires GitHub Actions to be enabled and the output branch to be published successfully.
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages"/>
+</p>
 
 ---
 
@@ -351,7 +353,9 @@ Contributions are welcome!
 
 ## 📄 License
 
-This project is intended for educational and personal learning purposes. Add an appropriate open-source license file if you plan to distribute it under a specific license.
+This project is intended for educational and personal learning purposes.
+
+Add an appropriate open-source license if you plan to distribute it under a specific license.
 
 ---
 
@@ -359,12 +363,18 @@ This project is intended for educational and personal learning purposes. Add an 
 
 If you like this project, give it a ⭐ on GitHub!
 
-\<p align="center">
-&#x20; \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=7C3AED&center=true&vCenter=true&width=650&lines=Thank+You+For+Visiting!;Keep+Learning+%F0%9F%9A%80;Keep+Building+%E2%9C%A8;Keep+Growing+%F0%9F%8C%9F](https://readme-typing-svg.demolab.com?font=Fira+Code\&size=22\&pause=1000\&color=7C3AED\&center=true\&vCenter=true\&width=650\&lines=Thank+You+For+Visiting!;Keep+Learning+%F0%9F%9A%80;Keep+Building+%E2%9C%A8;Keep+Growing+%F0%9F%8C%9F)" alt="Animated Footer"/>
-\</p>
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=25&pause=1000&color=7C3AED&center=true&vCenter=true&width=700&lines=Thank+You+For+Visiting!;Keep+Learning+%F0%9F%9A%80;Keep+Building+%E2%9C%A8;Keep+Growing+%F0%9F%8C%9F" alt="Animated Footer"/>
+</p>
 
-\<h3 align="center">🚀 Web Academy – Learn Today, Build Tomorrow!\</h3>
+<h3 align="center">
+  🚀 Web Academy – Learn Today, Build Tomorrow!
+</h3>
 
-\<p align="center">
-&#x20; Made with ❤️ using React.js and CSS3
-\</p>
+<p align="center">
+  Made with ❤️ using React.js and CSS3
+</p>
+
+<p align="center">
+  ⭐ Don't forget to star this repository! ⭐
+</p>

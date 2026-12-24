@@ -1,4 +1,24 @@
 
+<!-- ANIMATED TOP BANNER -->
+
+<p align="center">
+  <img
+    src="https://readme-typing-svg.demolab.com?font=Orbitron&size=35&duration=2500&pause=800&color=00D9FF&center=true&vCenter=true&width=1000&height=100&lines=🚀+WELCOME+TO+WEB+ACADEMY;✨+LEARN+TODAY%2C+BUILD+TOMORROW;💻+EXPLORE+MODERN+WEB+DEVELOPMENT;🌟+CREATE+YOUR+DIGITAL+FUTURE"
+    alt="Animated Web Academy Banner"
+  />
+</p>
+
+<p align="center">
+  <img
+    src="https://capsule-render.vercel.app/api?type=rect&color=0:0F172A,50:2563EB,100:7C3AED&height=8&section=header"
+    width="100%"
+    alt="Animated gradient divider"
+  />
+</p>
+
+# ✨ Web Academy – Modern Educational Website
+
+
 # ✨ Web Academy – Modern Educational Website
 
 <p align="center">

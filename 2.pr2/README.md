@@ -1,149 +1,78 @@
-# Web Academy -- React & Bootstrap Website
+<p align="center">
+  <img src="./assets/banner.svg" width="100%" alt="Web Academy: learn today, build tomorrow" />
+</p>
 
-A responsive educational website built with **React** and **Bootstrap
-5**. The project introduces a simple learning-platform layout with a
-navigation bar, image carousel, course cards, feedback form, and footer.
+<h1 align="center">✨ Web Academy – Modern Educational Website</h1>
 
-> **Project goal:** practise building reusable React components while
-> using Bootstrap classes for responsive layout and styling.
+<p align="center">A modern, responsive and interactive educational website</p>
 
-------------------------------------------------------------------------
+<p align="center">
+  <img src="https://img.shields.io/badge/React.js-Frontend-61DAFB?style=for-the-badge&logo=react&logoColor=black" alt="React.js"/>
+  <img src="https://img.shields.io/badge/Bootstrap-5-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white" alt="Bootstrap 5"/>
+  <img src="https://img.shields.io/badge/CSS3-Animations-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3"/>
+  <img src="https://img.shields.io/badge/JavaScript-ES6+-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript"/>
+  <img src="https://img.shields.io/badge/Status-Active-success?style=for-the-badge" alt="Status: active"/>
+</p>
 
-## Table of Contents
+<p align="center">
+  <a href="#-about">About</a> •
+  <a href="#-features">Features</a> •
+  <a href="#️-tech-stack">Tech stack</a> •
+  <a href="#-getting-started">Getting started</a> •
+  <a href="#-roadmap">Roadmap</a>
+</p>
 
-1.  [Project Overview](#project-overview)
-2.  [Features](#features)
-3.  [Technology Stack](#technology-stack)
-4.  [Project Structure](#project-structure)
-5.  [Getting Started](#getting-started)
-6.  [Application Components](#application-components)
-7.  [Animations and Visual Effects](#animations-and-visual-effects)
-8.  [Bootstrap Setup](#bootstrap-setup)
-9.  [Recommended Improvements](#recommended-improvements)
-10. [Troubleshooting](#troubleshooting)
-11. [Author](#author)
+---
 
-------------------------------------------------------------------------
+## 🌟 About
 
-## Project Overview
+**Web Academy** is an educational website built with React.js, Bootstrap 5, JavaScript, HTML5 and CSS3. It offers professional styling, interactive course cards, smooth animations and responsive layouts.
 
-**Web Academy** is a small educational website concept for presenting
-web-development courses and collecting visitor feedback.
+## 🎨 Features
 
-The interface is divided into clear sections:
+<table>
+<tr>
+<td align="center" width="50%"><h3>🎨 Modern UI</h3>Professional layouts, gradients and shadows.</td>
+<td align="center" width="50%"><h3>✨ CSS animations</h3>Floating images, hover effects and smooth transitions.</td>
+</tr>
+<tr>
+<td align="center"><h3>🚀 Scroll reveal</h3>Elements animate as they enter the viewport.</td>
+<td align="center"><h3>📱 Responsive</h3>Works on desktop, tablet and mobile.</td>
+</tr>
+</table>
 
--   **Header:** brand name, navigation links, dropdown menu, and search
-    field.
--   **Home:** a three-slide carousel introducing the developer and
-    web-development topics.
--   **Courses:** six course cards covering frontend, backend,
-    programming, and design.
--   **Feedback:** a Bootstrap form for collecting visitor details and
-    comments.
--   **Footer:** about information, useful links, course names, contact
-    details, and social links.
+<details>
+<summary><b>🎬 Animation effects by component</b></summary>
 
-The design uses Bootstrap's responsive grid so that content can adapt to
-desktop, tablet, and mobile screen sizes.
+| Component | Effect |
+|---|---|
+| Navbar | Animated gradient underline |
+| Hero section | Fade-in and slide-up |
+| Hero image | Floating animation |
+| Heading | Animated gradient text |
+| Course cards | Hover lift and image zoom |
+| Buttons | Gradient hover transitions |
+| Images | Smooth zoom |
+| Feedback form | Animated focus |
+| Sections | Scroll reveal |
+| Footer | Smooth link transitions |
 
-## Features
+Built with CSS keyframes, transitions, transforms, linear gradients, the Intersection Observer API and React's `useEffect`.
 
-### Responsive navigation
+</details>
 
--   Bootstrap navbar with a collapsible mobile menu.
--   Brand name and navigation links.
--   Dropdown menu for additional links.
--   Search input and button.
+## 🛠️ Tech stack
 
-### Home carousel
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=react,js,html,css,bootstrap,vite,github,vscode" alt="React, JavaScript, HTML, CSS, Bootstrap, Vite, GitHub, VS Code"/>
+</p>
 
--   Three slides with images and captions.
--   Previous and next controls.
--   Slide indicators.
--   Bootstrap carousel transition effect.
+## 📂 Project structure
 
-### Course cards
-
-The course section contains six learning topics:
-
-  -----------------------------------------------------------------------
-  Course                  Category                Main topics
-  ----------------------- ----------------------- -----------------------
-  React JS Development    Frontend Development    Components, reusable
-                                                  UI, interactive
-                                                  applications
-
-  HTML & CSS              Web Designing           Page structure,
-                                                  styling, responsive
-                                                  layouts
-
-  C++ Programming         Programming             Variables, loops,
-                                                  functions, OOP
-
-  Node JS Development     Backend Development     Server-side development
-                                                  and REST APIs
-
-  JavaScript Programming  Web Programming         Events, arrays,
-                                                  objects, DOM, ES6
-
-  Website UI/UX Design    UI/UX Design            Layout, typography,
-                                                  colour, usability
-  -----------------------------------------------------------------------
-
-Each card includes an image, category badge, title, description, and
-call-to-action button. The `h-100` class keeps cards in a row at a
-consistent height, while a fixed image height and `object-fit: cover`
-keep the image areas uniform.
-
-### Feedback form
-
--   Email and password fields.
--   Address and city fields.
--   State selection and PIN code.
--   Terms-and-conditions checkbox.
--   Submit and reset buttons.
-
-**Current limitation:** the form is a frontend example. It does not
-store or email submissions until a backend or form service is connected.
-A password field is not normally required for a feedback form; remove it
-unless authentication is genuinely part of the application.
-
-### Footer
-
--   About the website.
--   Quick navigation links.
--   Course list.
--   Contact information.
--   Social media links.
--   Copyright notice.
-
-Replace the sample contact information and social URLs with real project
-details before publishing.
-
-------------------------------------------------------------------------
-
-## Technology Stack
-
-  Technology           Purpose
-  -------------------- --------------------------------------------------
-  React                Component-based user interface
-  JavaScript (ES6+)    Application logic
-  Bootstrap 5          Responsive layout and UI components
-  HTML5 / JSX          Page structure
-  CSS                  Optional custom animation and visual refinements
-  Vite (recommended)   Development server and build tooling
-
-The project uses React components, but the layout and most styling are
-provided by Bootstrap utility classes and components.
-
-------------------------------------------------------------------------
-
-## Project Structure
-
-A clean project structure makes each section easier to maintain:
-
-``` text
+```text
 web-academy/
+├── assets/
+│   └── banner.svg
 ├── public/
 │   └── my.png
 ├── src/
@@ -153,389 +82,87 @@ web-academy/
 │   │   ├── Cards.jsx
 │   │   ├── Feedback.jsx
 │   │   └── Footer.jsx
+│   ├── animations.css
+│   ├── scrollAnimation.js
 │   ├── App.jsx
 │   └── main.jsx
+├── .github/workflows/snake.yml
 ├── index.html
 ├── package.json
 └── README.md
 ```
 
-Keep the local carousel image `my.png` inside the `public` directory. In
-a Vite project, reference it as `/my.png` rather than `./public/my.png`.
+## 🚀 Getting started
 
-------------------------------------------------------------------------
-
-## Getting Started
-
-### 1. Install Node.js
-
-Install a current LTS version of Node.js. Check that Node.js and npm are
-available:
-
-``` bash
-node -v
-npm -v
-```
-
-### 2. Create a React project (if you do not already have one)
-
-``` bash
-npm create vite@latest web-academy -- --template react
+```bash
+git clone YOUR_GITHUB_REPOSITORY_URL
 cd web-academy
 npm install
-```
-
-### 3. Install Bootstrap
-
-``` bash
 npm install bootstrap
-```
-
-### 4. Import Bootstrap
-
-In `src/main.jsx`, import Bootstrap CSS and JavaScript once:
-
-``` jsx
-import React from "react";
-import ReactDOM from "react-dom/client";
-import "bootstrap/dist/css/bootstrap.min.css";
-import "bootstrap/dist/js/bootstrap.bundle.min.js";
-import App from "./App.jsx";
-
-ReactDOM.createRoot(document.getElementById("root")).render(
-  <React.StrictMode>
-    <App />
-  </React.StrictMode>
-);
-```
-
-The Bootstrap bundle includes the JavaScript required by the navbar
-collapse, dropdown, and carousel data attributes.
-
-### 5. Add the components
-
-Create the component files in `src/components/` and place the
-corresponding component code in each file. Each file should have one
-default export.
-
-### 6. Compose the application
-
-Example `src/App.jsx`:
-
-``` jsx
-import Header from "./components/Header";
-import Home from "./components/Home";
-import Cards from "./components/Cards";
-import Feedback from "./components/Feedback";
-import Footer from "./components/Footer";
-
-function App() {
-  return (
-    <>
-      <Header />
-      <main>
-        <Home />
-        <Cards />
-        <Feedback />
-      </main>
-      <Footer />
-    </>
-  );
-}
-
-export default App;
-```
-
-### 7. Start the development server
-
-``` bash
 npm run dev
 ```
 
-Open the local URL printed in the terminal (usually
-`http://localhost:5173`).
+Then open `http://localhost:5173`.
 
-### 8. Create a production build
+For production, run `npm run build` (output goes to `dist/`), then `npm run preview`.
 
-``` bash
-npm run build
+## 🎯 Using the animations
+
+`src/animations.css` holds the styles. `src/scrollAnimation.js` uses the Intersection Observer API to reveal elements on scroll.
+
+```jsx
+<section className="reveal">Your content</section>
 ```
 
-Vite writes the production-ready files to the `dist/` directory.
+Classes: `reveal`, `reveal-left`, `reveal-right`, `reveal-delay-1` to `reveal-delay-4`, `hero-content`, `hero-image`, `gradient-text`, `course-card`, `btn-animated`, `image-hover`.
 
-------------------------------------------------------------------------
+## ⚡ Performance and accessibility
 
-## Application Components
+- Lightweight CSS animations with no animation libraries
+- Intersection Observer for efficient scroll detection
+- Responsive layouts and reduced-motion support
 
-### `Header.jsx`
+## 📊 GitHub activity
 
-The header uses Bootstrap's `navbar`, `navbar-expand-lg`,
-`navbar-toggler`, `collapse`, and `dropdown` classes. Ensure the
-toggler's `data-bs-target` matches the `id` of the collapsible
-navigation element.
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/YOUR_GITHUB_USERNAME/YOUR_GITHUB_USERNAME/output/github-snake-dark.svg"/>
+    <img src="https://raw.githubusercontent.com/YOUR_GITHUB_USERNAME/YOUR_GITHUB_USERNAME/output/github-snake.svg" alt="Contribution snake"/>
+  </picture>
+</p>
 
-For a React project, remove unused imports such as `useRef` and
-`useState` if the component does not use them. Use meaningful link
-labels such as **GitHub** instead of a generic **Link**.
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight&hide_border=true" height="165" alt="GitHub stats"/>
+  <img src="https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME&theme=tokyonight&hide_border=true" height="165" alt="GitHub streak"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight&hide_border=true" height="165" alt="Top languages"/>
+</p>
 
-### `Home.jsx`
+## 🔮 Roadmap
 
-The home page uses the Bootstrap carousel. Important carousel
-requirements:
+- [ ] Student registration and login
+- [ ] Course enrollment and student dashboard
+- [ ] Video-based learning
+- [ ] Online payments
+- [ ] Admin dashboard
+- [ ] Course search and filtering
+- [ ] Backend API and database
+- [ ] Progress tracking
 
--   One carousel item must have the `active` class when the page first
-    loads.
--   Each indicator's `data-bs-slide-to` value must match its slide
-    index.
--   The carousel ID in `data-bs-target` must match the carousel
-    container ID.
--   Use an image path such as `/my.png` for a file in Vite's `public/`
-    folder.
+## 🤝 Contributing
 
-### `Cards.jsx`
+1. Fork the repository.
+2. Create a feature branch.
+3. Commit your changes.
+4. Open a pull request.
 
-The course section uses Bootstrap's grid:
+## 📄 License
 
-``` jsx
-<div className="row row-cols-1 row-cols-md-3 g-4">
-  <div className="col">
-    <div className="card h-100 shadow-sm">
-      {/* Card content */}
-    </div>
-  </div>
-</div>
-```
+For educational and personal learning purposes. Add an open-source license if you plan to distribute it.
 
-For consistent image dimensions:
+---
 
-``` jsx
-<img
-  src="YOUR_IMAGE_URL"
-  className="card-img-top"
-  alt="Course topic"
-  style={{ height: "220px", objectFit: "cover" }}
-/>
-```
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=25&pause=1000&color=7C3AED&center=true&vCenter=true&width=700&lines=Thank+You+For+Visiting!;Keep+Learning+%F0%9F%9A%80;Keep+Building+%E2%9C%A8" alt="Thank you for visiting"/>
+</p>
 
-Use descriptive `alt` text for accessibility. Check that external image
-URLs continue to work, or download properly licensed images and store
-them in `public/images/`.
-
-### `Feedback.jsx`
-
-Use `htmlFor` on React labels rather than the HTML attribute `for`:
-
-``` jsx
-<label htmlFor="email" className="form-label">
-  Email
-</label>
-<input
-  type="email"
-  className="form-control"
-  id="email"
-  placeholder="Enter your email"
-/>
-```
-
-Keep every input's `id` unique. Add `required` to fields that must be
-completed. A real feedback form should normally ask for a name, email,
-rating, and feedback message rather than a password.
-
-### `Footer.jsx`
-
-The footer uses Bootstrap background, text, grid, spacing, and link
-utility classes. Check that every footer link points to a valid page or
-external destination. The example phone number and email address are
-placeholders.
-
-------------------------------------------------------------------------
-
-## Animations and Visual Effects
-
-Bootstrap already provides useful interactive transitions for components
-such as the carousel, dropdown, and collapsible navbar. The carousel
-slides automatically only if a suitable interval or configuration is
-provided; the default markup can also be controlled manually with the
-previous and next buttons.
-
-For additional polish, optional custom CSS can add subtle hover and
-entrance effects. These effects do not replace Bootstrap's layout
-system.
-
-Create `src/animations.css`:
-
-``` css
-/* Smooth scrolling for in-page navigation */
-html {
-  scroll-behavior: smooth;
-}
-
-/* Subtle lift when hovering over a course card */
-.card {
-  transition: transform 0.25s ease, box-shadow 0.25s ease;
-}
-
-.card:hover {
-  transform: translateY(-6px);
-  box-shadow: 0 0.75rem 1.5rem rgba(0, 0, 0, 0.12);
-}
-
-/* Gentle image zoom inside a card */
-.card-img-top {
-  transition: transform 0.35s ease;
-}
-
-.card:hover .card-img-top {
-  transform: scale(1.03);
-}
-
-/* Respect visitors who prefer reduced motion */
-@media (prefers-reduced-motion: reduce) {
-  html {
-    scroll-behavior: auto;
-  }
-
-  *,
-  *::before,
-  *::after {
-    animation-duration: 0.01ms !important;
-    transition-duration: 0.01ms !important;
-  }
-}
-```
-
-Import the optional file once in `main.jsx`, after the Bootstrap
-imports:
-
-``` jsx
-import "./animations.css";
-```
-
-**Important:** the card image zoom can be clipped by the card boundary.
-If you use this effect, add `overflow-hidden` to the card element:
-
-``` jsx
-<div className="card h-100 shadow-sm overflow-hidden">
-```
-
-Keep animations short and subtle. Avoid excessive movement, flashing
-effects, or animations that make text difficult to read. The
-reduced-motion rule helps accommodate users who have requested less
-motion in their device settings.
-
-------------------------------------------------------------------------
-
-## Bootstrap Setup
-
-Useful Bootstrap classes used throughout the project:
-
-  Class                             Usage
-  --------------------------------- ----------------------------------
-  `container` / `container-fluid`   Page width and horizontal layout
-  `row` / `col-md-*`                Responsive grid
-  `g-3` / `g-4`                     Grid gutters
-  `mt-*` / `mb-*` / `p-*`           Spacing
-  `navbar`                          Navigation bar
-  `carousel`                        Image slider
-  `card`                            Course content panel
-  `badge`                           Course category label
-  `form-control`                    Text and email inputs
-  `form-select`                     Dropdown selection
-  `btn btn-primary`                 Primary action button
-  `bg-dark` / `text-white`          Footer appearance
-  `shadow-sm`                       Subtle shadow
-  `h-100`                           Full available height
-
-Refer to the [Bootstrap
-documentation](https://getbootstrap.com/docs/5.3/) for complete class
-references and component options.
-
-------------------------------------------------------------------------
-
-## Recommended Improvements
-
-The current project is a frontend learning project. The following
-improvements can make it more complete:
-
-1.  **Functional navigation:** connect the navbar links to real sections
-    or add React Router for separate pages.
-2.  **Working search:** implement course filtering instead of leaving
-    the search form as a visual example.
-3.  **Feedback validation:** validate required fields and display a
-    clear success or error message.
-4.  **Data handling:** connect the feedback form to a secure backend or
-    trusted form service.
-5.  **Course details:** make each Read More link open a course detail
-    page.
-6.  **Accessibility:** use meaningful image descriptions, visible focus
-    states, and clear form labels.
-7.  **Image reliability:** use locally stored, licensed images where
-    possible instead of temporary thumbnail URLs.
-8.  **Responsive testing:** check the page at mobile, tablet, laptop,
-    and wide desktop widths.
-
-### Before publishing
-
--   Replace sample contact details.
--   Verify every navigation and social media link.
--   Confirm all images load.
--   Test the mobile navbar, dropdown, and carousel.
--   Test the feedback form and explain clearly what happens after
-    submission.
--   Run `npm run build` and resolve any build errors.
-
-------------------------------------------------------------------------
-
-## Troubleshooting
-
-  ---------------------------------------------------------------------------------
-  Problem                             Possible fix
-  ----------------------------------- ---------------------------------------------
-  Navbar toggle does not open         Import
-                                      `bootstrap/dist/js/bootstrap.bundle.min.js`
-
-  Dropdown does not open              Check that Bootstrap's JavaScript bundle is
-                                      imported
-
-  Carousel controls do not work       Check the carousel ID and `data-bs-target`
-                                      values
-
-  Local image does not display        For Vite `public/my.png`, use `/my.png`
-
-  JSX label warning                   Replace `for` with `htmlFor`
-
-  Cards have different heights        Add `h-100` to each card
-
-  Card images have different sizes    Apply the same image height and
-                                      `object-fit: cover`
-
-  Feedback form does not save data    Connect it to a backend or form service
-  ---------------------------------------------------------------------------------
-
-------------------------------------------------------------------------
-
-## Author
-
-**Harshit Kunjadiya**
-
--   GitHub:
-    [harshit-kunjadiya-07](https://github.com/harshit-kunjadiya-07)
--   Project: Web Academy -- React & Bootstrap Website
-
-------------------------------------------------------------------------
-
-## License
-
-This project is intended for learning and demonstration. Before
-redistributing or publishing images, fonts, or other third-party assets,
-check and follow their respective licences.
-
-# project image
-
-![Project Image](./output/1.png)
-![Project Image](./output/2.png)
-![Project Image](./output/3.png)
-
-# Project Video
-
-[ project Video](https://drive.google.com/file/d/1KAWaE40pKeW0lqGI3wytSuWK5K3m1rtE/view?usp=sharing)
+<p align="center">⭐ If you like this project, give it a star!<br/>Made with ❤️ using React.js and CSS3</p>

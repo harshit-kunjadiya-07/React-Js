@@ -161,6 +161,17 @@ For educational and personal learning purposes. Add an open-source license if yo
 
 ---
 
+# project image
+
+![Project Image](./output/1.png)
+![Project Image](./output/2.png)
+![Project Image](./output/3.png)
+
+# Project Video
+
+[ project Video](https://drive.google.com/file/d/1KAWaE40pKeW0lqGI3wytSuWK5K3m1rtE/view?usp=sharing)
+
+
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=25&pause=1000&color=7C3AED&center=true&vCenter=true&width=700&lines=Thank+You+For+Visiting!;Keep+Learning+%F0%9F%9A%80;Keep+Building+%E2%9C%A8" alt="Thank you for visiting"/>
 </p>

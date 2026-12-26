@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/banner.svg" width="100%" alt="Web Academy: learn today, build tomorrow" />
+  <img src="./src/assets/banner.svg" width="100%" alt="Web Academy: learn today, build tomorrow" />
 </p>
 
 <h1 align="center">✨ Web Academy – Modern Educational Website</h1>
